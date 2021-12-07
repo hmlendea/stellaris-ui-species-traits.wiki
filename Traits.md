@@ -1,0 +1,166 @@
+# Positive traits
+
+ - **Brave** _(2)_
+   - Army Morale: +15%
+   - Army Damage: +15%
+ - **Deceitful** _(2)_
+   - Monthly Influence: +10%
+ - **Optimistic** _(1)_
+   - Happiness: +5%
+ - **Agile** _(2)_
+   - Kinetic Weapon Attack Speed: +5%
+   - Energy Weapon Attack Speed: +5%
+   - Explosive Weapon Attack Speed: +5%
+ - **Very Agile** _(3)_
+   - Kinetic Weapon Attack Speed: +7%
+   - Energy Weapon Attack Speed: +7%
+   - Explosive Weapon Attack Speed: +7%
+   - Army Damage: +30%
+ - **Extremely Agile** _(4)_
+   - Kinetic Weapon Attack Speed: +10%
+   - Energy Weapon Attack Speed: +10%
+   - Explosive Weapon Attack Speed: +10%
+   - Army Damage: +50%
+ - **Light Eaters** _(1)_
+   - Pop Food Upkeep: -10%
+ - **Very Light Eaters** _(2)_
+   - Pop Food Upkeep: -15%
+ - **Extremely Light Eaters** _(3)_
+   - Pop Food Upkeep: -20%
+ - **Creative** _(2)_
+   - 🎗️ Unity from 👤 Jobs: +10%
+   - Amenities: +10%
+ - **Very Creative** _(3)_
+   - 🎗️ Unity from 👤 Jobs: +15%
+   - Amenities: +15%
+ - **Extremely Creative** _(5)_
+   - 🎗️ Unity from 👤 Jobs: +20%
+   - Amenities: +20%
+ - **Undemanding** _(1)_
+   - Pop Amenities Usage: -10%
+   - Pop Consumer Goods Upkeep: -1%
+   - Pop Housing Usage: -1%
+ - **Very Undemanding** _(2)_
+   - Pop Amenities Usage: -12%
+   - Pop Consumer Goods Upkeep: -2.50%
+   - Pop Housing Usage: -2%
+ - **Extremely Undemanding** _(3)_
+   - Pop Amenities Usage: -15%
+   - Pop Consumer Goods Upkeep: -5%
+   - Pop Housing Usage: -5%
+
+Extra tiers that complement vanilla traits:
+ - **Very Adaptive** _(3)_
+   - Habitability: +15%
+ - **Very Rapid Breeders** _(4)_
+   - Pop Growth Speed: +20%
+ - **Extremely Rapid Breeders** _(6)_
+   - Pop Growth Speed: +40%
+ - **Extremely Strong** _(5)_
+   - Army Damage: +60%
+   - Worker Pop Resource Output: +7.50%
+ - **Long-lived** _(2)_
+   - Leader Lifespan: +40 Years
+ - **Very Long-lived** _(3)_
+   - Leader Lifespan: +60 Years
+ - **Very Talented** _(2)_
+   - Leader Level Cap: +2
+ - **Very Traditional** _(2)_
+   - 🎗️ Unity from 👤 Jobs: +20%
+ - **Very Docile** _(3)_
+   - Empire Sprawl from Pops: -15%
+
+# Negative traits
+
+ - **Craven** _(-2)_
+   - Army Morale: -15%
+   - Army Damage: -15%
+ - **Trusting** _(-2)_
+   - Monthly Influence: -10%
+ - **Pessimistic** _(-1)_
+   - Happiness: -5%
+ - **Sluggish** _(-2)_
+   - Kinetic Weapon Attack Speed: -5%
+   - Energy Weapon Attack Speed: -5%
+   - Explosive Weapon Attack Speed: -5%
+ - **Very Sluggish** _(-3)_
+   - Kinetic Weapon Attack Speed: -7%
+   - Energy Weapon Attack Speed: -7%
+   - Explosive Weapon Attack Speed: -7%
+   - Army Damage: +30%
+ - **Extremely Sluggish** _(-4)_
+   - Kinetic Weapon Attack Speed: -10%
+   - Energy Weapon Attack Speed: -10%
+   - Explosive Weapon Attack Speed: -10%
+   - Army Damage: -50%
+ - **Gluttonous** _(-1)_
+   - Pop Food Upkeep: +10%
+ - **Very Gluttonous** _(-2)_
+   - Pop Food Upkeep: +15%
+ - **Extremely Gluttonous** _(-3)_
+   - Pop Food Upkeep: +20%
+ - **Uncreative** _(-2)_
+   - 🎗️ Unity from 👤 Jobs: -10%
+   - Amenities: -10%
+ - **Very Uncreative** _(-3)_
+   - 🎗️ Unity from 👤 Jobs: -15%
+   - Amenities: -15%
+ - **Extremely Uncreative** _(-5)_
+   - 🎗️ Unity from 👤 Jobs: -20%
+   - Amenities: -20%
+ - **Demanding** _(-1)_
+   - Pop Amenities Usage: +10%
+   - Pop Consumer Goods Upkeep: +1%
+   - Pop Housing Usage: +1%
+ - **Very Demanding** _(-2)_
+   - Pop Amenities Usage: +12%
+   - Pop Consumer Goods Upkeep: +2.50%
+   - Pop Housing Usage: +2%
+ - **Extremely Demanding** _(-3)_
+   - Pop Amenities Usage: +15%
+   - Pop Consumer Goods Upkeep: +5%
+   - Pop Housing Usage: +5%
+
+Extra tiers that complement vanilla traits:
+ - **Urban** _(-2)_
+   - 🍏 Food from 👤 Jobs: -15%
+ - **Uneconomical** _(-2)_
+   - ⚡ Energy Credits from 👤 Jobs: -15%
+ - **Lazy** _(-2)_
+   - 💎 Minerals from 👤 Jobs: -15%
+ - **Dumb** _(-2)_
+   - ⚙️ Engineering Research from 👤 Jobs: -10%
+   - ⚛️ Physics Research from 👤 Jobs: -10%
+   - 🌐 Society Research from 👤 Jobs: -10%
+ - **Poor Engineers** _(-1)_
+   - ⚙️ Engineering Research from 👤 Jobs: -15%
+ - **Poor Physicists** _(-1)_
+   - ⚛️ Physics Research from 👤 Jobs: -15%
+ - **Poor Sociologists** _(-1)_
+   - 🌐 Society Research from 👤 Jobs: -15%
+ - **Very Nonadaptive** _(-3)_
+   - Habitability: -15%
+ - **Extremely Nonadaptive** _(-4)_
+   - Habitability: -20%
+ - **Non-resilient** _(-1)_
+   - Defense Army Damage: -50%
+ - **Very Slow Breeders** _(-4)_
+   - Pop Growth Speed: -20%
+ - **Extremely Slow Breeders** _(-6)_
+   - Pop Growth Speed: -40%
+ - **Very Weak** _(-3)_
+   - Army Damage: +40%
+   - Worker Pop Resource Output: +5%
+ - **Extremely Weak** _(-5)_
+   - Army Damage: -60%
+   - Worker Pop Resource Output: -7.50%
+ - **Short-lived** _(-2)_
+   - Leader Lifespan: -20 Years
+ - **Very Short-lived** _(-3)_
+   - Leader Lifespan: -30 Years
+ - **Momentary** _(-4)_
+   - Leader Lifespan: -40 Years
+ - **Very Quarrelsome** _(-2)_
+   - 🎗️ Unity from 👤 Jobs: -20%
+ - **Very Unruly** _(-3)_
+   - Empire Sprawl from Pops: +15%
